@@ -1,0 +1,19 @@
+[Desktop Entry]
+Type=Application
+Name=Zeroplus Studio
+GenericName=Controller settings
+GenericName[fr]=Réglages de manette
+GenericName[es]=Configuración del mando
+GenericName[ru]=Настройки геймпада
+GenericName[zh_CN]=手柄设置
+Comment=Test and configure a Zeroplus P4 USB controller
+Comment[fr]=Tester et configurer la Zeroplus P4 USB
+Comment[es]=Probar y configurar el mando Zeroplus P4 USB
+Comment[ru]=Проверка и настройка Zeroplus P4 USB
+Comment[zh_CN]=测试和配置 Zeroplus P4 USB 手柄
+Exec=/usr/bin/python3 -EsB "@APP@/studio.py"
+Icon=@APP@/studio.png
+Terminal=false
+StartupNotify=true
+Categories=Settings;HardwareSettings;
+Keywords=controller;manette;Zeroplus;gamepad;joystick;

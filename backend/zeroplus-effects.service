@@ -1,0 +1,23 @@
+[Unit]
+Description=LED et vibrations Zeroplus P4
+Requires=zeroplus-effects.socket
+After=zeroplus-effects.socket
+[Service]
+ExecStart=/usr/bin/python3 -BIS /usr/local/lib/zeroplus-studio/output.py
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+DevicePolicy=closed
+DeviceAllow=char-hidraw w
+DeviceAllow=char-input r
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/zeroplus-studio
+ProtectKernelTunables=yes
+PrivateTmp=yes
+RestrictAddressFamilies=AF_UNIX
+RestrictSUIDSGID=yes
+UMask=0077
+[Install]
+WantedBy=multi-user.target

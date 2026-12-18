@@ -1,0 +1,2 @@
+SUBSYSTEM=="hid", KERNEL=="0003:0C12:0E19.*", ACTION=="add", RUN+="/usr/bin/systemctl --no-block start zeroplus-p4@%k.service"
+SUBSYSTEM=="hid", KERNEL=="0003:0C12:0E19.*", ACTION=="remove", RUN+="/usr/bin/systemctl --no-block stop zeroplus-p4@%k.service"

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.o
+*.so
+*.log
+*.status
+*.tmp
+.env*
+.venv/
+profils.json
+*.zip

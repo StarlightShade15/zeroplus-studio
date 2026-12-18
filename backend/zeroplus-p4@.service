@@ -1,0 +1,13 @@
+[Unit]
+Description=Zeroplus P4 USB HID correction %i
+After=systemd-udevd.service
+ConditionPathExists=/sys/bus/hid/devices/%i
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/bin/python3 -I /usr/local/lib/zeroplus-studio/attach.py add %i
+ExecStop=/usr/bin/python3 -I /usr/local/lib/zeroplus-studio/attach.py remove %i
+TimeoutStartSec=20
+ExecStartPost=/usr/bin/python3 -BIS /usr/local/lib/zeroplus-studio/control.py boot %i
+ExecStopPost=/usr/bin/python3 -BIS /usr/local/lib/zeroplus-studio/control.py stop %i

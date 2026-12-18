@@ -1,0 +1,152 @@
+fr	en	es	ru	zh
+Langue	Language	Idioma	Язык	语言
+Relancez Zeroplus Studio pour changer de langue.	Reopen Zeroplus Studio to switch languages.	Reinicia Zeroplus Studio para cambiar el idioma.	Перезапустите Zeroplus Studio для смены языка.	请重新打开 Zeroplus Studio 以切换语言。
+Connexion…	Connecting…	Conectando…	Подключение…	正在连接…
+PROFIL	PROFILE	PERFIL	ПРОФИЛЬ	配置
+Nouveau	New	Nuevo	Создать	新建
+Créer une copie de ces réglages	Copy these settings	Copiar estos ajustes	Скопировать настройки	复制这些设置
+Gérer ce profil	Manage profile	Gestionar perfil	Управление профилем	管理配置
+Renommer	Rename	Renombrar	Переименовать	重命名
+Dupliquer	Duplicate	Duplicar	Дублировать	创建副本
+Supprimer	Delete	Eliminar	Удалить	删除
+Lecture du profil actif…	Reading active profile…	Leyendo perfil activo…	Чтение профиля…	正在读取当前配置…
+Aide et fonctionnement	Help	Ayuda	Справка	帮助
+Gâchettes	Triggers	Gatillos	Триггеры	扳机
+Sticks	Sticks	Palancas	Стики	摇杆
+Boutons	Buttons	Botones	Кнопки	按键
+Effets	Effects	Efectos	Эффекты	效果
+Annuler	Cancel	Cancelar	Отмена	取消
+Reprendre les valeurs enregistrées	Restore saved settings	Restaurar ajustes guardados	Вернуть настройки	恢复已保存的设置
+Enregistrer	Save	Guardar	Сохранить	保存
+Appliquer	Apply	Aplicar	Применить	应用
+Enregistrer et appliquer à tout Linux	Save and apply across Linux	Guardar y aplicar en Linux	Сохранить и применить в Linux	保存并在 Linux 全局应用
+Test en direct	Live input	Prueba en vivo	Проверка ввода	实时测试
+Stick gauche	Left stick	Palanca izquierda	Левый стик	左摇杆
+Stick droit	Right stick	Palanca derecha	Правый стик	右摇杆
+●  Manette active	●  Controller active	●  Mando activo	●  Геймпад активен	●  手柄已激活
+Commande reçue dans les 30 dernières secondes.	Input received in the last 30 seconds.	Se recibió una entrada en los últimos 30 segundos.	За последние 30 секунд получен сигнал.	最近 30 秒内收到了输入。
+Vérifiez la liaison avec Croix. Mode PC avec Options + Home.	Press Cross to check the link. Options + Home enables PC mode.	Pulsa Cruz para comprobar la conexión. Options + Home activa el modo PC.	Для проверки нажмите крестик. Режим ПК включается сочетанием Options + Home.	按叉键检查连接。按 Options + Home 启用电脑模式。
+Récepteur USB	USB receiver	Receptor USB	USB-приёмник	USB 接收器
+Cliquez sur un bouton du dessin pour le réaffecter.	Click a button on the controller to remap it.	Haz clic en un botón del dibujo para reasignarlo.	Нажмите кнопку на схеме для переназначения.	点击图中的按键即可重新分配。
+Branchez le récepteur USB pour tester la manette.	Connect the USB receiver to test the controller.	Conecta el receptor USB para probar el mando.	Для проверки подключите USB-приёмник.	插入 USB 接收器以测试手柄。
+Échanger deux boutons	Swap two buttons	Intercambiar dos botones	Поменять кнопки местами	交换两个按键
+Choisir une destination échange les deux commandes.	Select a destination to swap both controls.	Elige un destino para intercambiar los controles.	Выберите назначение для обмена кнопок.	选择目标即可交换两个按键。
+Rétablir l’ordre des boutons	Reset button order	Restaurar botones	Сбросить назначения	恢复按键顺序
+Gâchette gauche	Left trigger	Gatillo izquierdo	Левый триггер	左扳机
+Gâchette droite	Right trigger	Gatillo derecho	Правый триггер	右扳机
+Rétablir les valeurs par défaut de ce côté	Reset this side	Restaurar este lado	Сбросить эту сторону	重置这一侧
+Instantané	Instant	Instantáneo	Мгновенно	即时
+Progressif	Analog	Progresivo	Плавно	渐进
+Seuil de départ	Start threshold	Umbral inicial	Порог срабатывания	起始阈值
+Pleine puissance à	Full output at	Máximo al	Максимум при	满量程阈值
+100 % dès que le seuil est franchi.	100% once the threshold is crossed.	100 % al superar el umbral.	100 % при превышении порога.	超过阈值后立即输出 100%。
+Zone morte	Dead zone	Zona muerta	Мёртвая зона	死区
+Sensibilité	Sensitivity	Sensibilidad	Чувствительность	灵敏度
+Inverser 	Invert 	Invertir 	Инверсия 	反转␠
+Copier les réglages gauche → droite	Copy left to right	Copiar de izquierda a derecha	Копировать слева направо	将左侧设置复制到右侧
+●   Profil actif   ·   	●   Active   ·   	●   Activo   ·   	●   Активен   ·   	●   当前配置   ·␠
+Personnalisé	Custom	Personalizado	Свой	自定义
+Service indisponible	Service unavailable	Servicio no disponible	Служба недоступна	服务不可用
+Communication avec la manette…	Contacting controller…	Conectando con el mando…	Связь с геймпадом…	正在连接手柄…
+Modifications en attente. Appliquer les enregistre aussi.	Unsaved changes. Apply also saves them.	Cambios pendientes. Aplicar también los guarda.	Есть изменения. Применение также сохранит их.	有未保存的更改。应用时会一并保存。
+Module indisponible. Rebranchez la manette.	Module unavailable. Reconnect the controller.	Módulo no disponible. Reconecta el mando.	Модуль недоступен. Переподключите геймпад.	模块不可用。请重新连接手柄。
+Profil actif sous Linux.	Profile active in Linux.	Perfil activo en Linux.	Профиль активен в Linux.	配置已在 Linux 中生效。
+Profil prêt pour la prochaine connexion USB.	Ready for the next USB connection.	Listo para la próxima conexión USB.	Готово к следующему подключению USB.	配置将在下次 USB 连接时生效。
+Service indisponible. Cliquez sur Appliquer pour réessayer.	Service unavailable. Click Apply to retry.	Servicio no disponible. Pulsa Aplicar para reintentar.	Служба недоступна. Нажмите «Применить» ещё раз.	服务不可用。点击应用重试。
+Profil enregistré. Cliquez sur Appliquer pour l’activer.	Profile saved. Click Apply to activate it.	Perfil guardado. Pulsa Aplicar para activarlo.	Профиль сохранён. Нажмите «Применить».	配置已保存。点击应用以启用。
+Abandonner les modifications non enregistrées ?	Discard unsaved changes?	¿Descartar cambios sin guardar?	Отменить несохранённые изменения?	放弃未保存的更改？
+Abandonner	Discard	Descartar	Сбросить	放弃
+Renommer le profil	Rename profile	Renombrar perfil	Переименовать профиль	重命名配置
+Nouveau profil	New profile	Nuevo perfil	Новый профиль	新建配置
+Créer	Create	Crear	Создать	创建
+Nom du profil	Profile name	Nombre del perfil	Имя профиля	配置名称
+Ex. Aventure	e.g. Adventure	Ej. Aventura	Например, Приключение	例如，冒险
+Ce nom existe déjà.	This name is taken.	Este nombre ya existe.	Имя уже занято.	名称已存在。
+Le nom sera modifié.	The name will change.	Se cambiará el nombre.	Имя будет изменено.	将更改名称。
+Ce profil reprend les réglages affichés.	This copies the current settings.	Se copiarán los ajustes actuales.	Будут скопированы текущие настройки.	将复制当前设置。
+Échec de l’enregistrement	Save failed	Error al guardar	Ошибка сохранения	保存失败
+Profil conservé	Profile kept	Perfil conservado	Профиль сохранён	已保留配置
+Activez un autre profil avant de supprimer celui-ci.	Activate another profile before deleting this one.	Activa otro perfil antes de eliminar este.	Сначала активируйте другой профиль.	删除前请先启用其他配置。
+Supprimer ce profil et ses modifications ?	Delete this profile and its changes?	¿Eliminar el perfil y sus cambios?	Удалить профиль и изменения?	删除此配置及其更改？
+Le profil n’a pas pu être appliqué	Could not apply profile	No se pudo aplicar el perfil	Не удалось применить профиль	无法应用配置
+Manette	Controller	Mando	Геймпад	手柄
+✓  Profil appliqué sous Linux.	✓  Profile applied in Linux.	✓  Perfil aplicado en Linux.	✓  Профиль применён в Linux.	✓  配置已在 Linux 中应用。
+Impossible de lire les profils.	Cannot read profiles.	No se pueden leer los perfiles.	Не удалось прочитать профили.	无法读取配置。
+Récepteur débranché	Receiver disconnected	Receptor desconectado	Приёмник отключён	接收器未连接
+Récepteur détecté	Receiver detected	Receptor detectado	Приёмник обнаружен	已检测到接收器
+Accès USB indisponible	USB unavailable	USB no disponible	Нет доступа к USB	无法访问 USB
+Carré	Square	Cuadrado	Квадрат	方块
+Croix	Cross	Cruz	Крестик	叉
+Rond	Circle	Círculo	Круг	圆圈
+Triangle	Triangle	Triángulo	Треугольник	三角
+Auxiliaire	Auxiliary	Auxiliar	Дополнительно	辅助
+Haut	Up	Arriba	Вверх	上
+Droite	Right	Derecha	Вправо	右
+Bas	Down	Abajo	Вниз	下
+Gauche	Left	Izquierda	Влево	左
+Course	Racing	Carreras	Гонки	竞速
+Rouge	Red	Rojo	Красный	红色
+Jaune-vert	Yellow-green	Verde lima	Жёлто-зелёный	黄绿色
+Vert	Green	Verde	Зелёный	绿色
+Bleu clair	Light blue	Azul claro	Голубой	浅蓝色
+Violet	Purple	Violeta	Фиолетовый	紫色
+Blanc	White	Blanco	Белый	白色
+Commande reçue • liaison active	Input received • connected	Entrada recibida • conectado	Сигнал получен • связь активна	收到输入 • 连接正常
+Mode PC  ·  Options + Home, puis testez Croix.	PC mode  ·  Options + Home, then press Cross.	Modo PC  ·  Options + Home y después Cruz.	Режим ПК  ·  Options + Home, затем крестик.	电脑模式  ·  Options + Home，然后按叉键。
+Branchez le récepteur USB.	Connect the USB receiver.	Conecta el receptor USB.	Подключите USB-приёмник.	请插入 USB 接收器。
+Vibrations	Vibration	Vibración	Вибрация	振动
+Barre lumineuse	Light bar	Barra de luz	Световая панель	灯条
+Cycle RGB	RGB cycle	Ciclo RGB	Цикл RGB	RGB 循环
+Tester	Test	Probar	Проверить	测试
+Vitesse du cycle	Cycle speed	Velocidad del ciclo	Скорость цикла	循环速度
+ tours/min	 cycles/min	 ciclos/min	 циклов/мин	 次/分钟
+Sans changement	Keep as is	Sin cambios	Без изменений	保持不变
+Éteindre	Turn off	Apagar	Выключить	关闭
+Fondu sinusoïdal. Pour un effet plus lent, essayez 1 à 5 tours/min. Cliquez sur Cycle RGB pour tester.	Sine fade. Try 1–5 cycles/min for a slower effect. Click RGB cycle to preview.	Transición sinusoidal. Prueba 1–5 ciclos/min para ir más despacio. Pulsa Ciclo RGB.	Синусоидальный переход. Для медленной смены выберите 1–5 циклов/мин. Нажмите «Цикл RGB».	正弦渐变。可选择每分钟 1 到 5 次循环来降低速度。点击 RGB 循环预览。
+Cliquez pour tester pendant 4 secondes. Appliquez le profil pour conserver le réglage.	Click to preview for 4 seconds. Apply the profile to keep it.	Pulsa para probar 4 segundos. Aplica el perfil para guardar.	Нажмите для проверки на 4 секунды. Примените профиль для сохранения.	点击预览 4 秒。应用配置以保留设置。
+Essai libre des couleurs	Try colors	Probar colores	Проверка цветов	自由试色
+Moteur gauche	Left motor	Motor izquierdo	Левый мотор	左马达
+Moteur droit	Right motor	Motor derecho	Правый мотор	右马达
+Durée à chaque appui	Pulse duration	Duración por pulsación	Длительность импульса	每次按压时长
+Droit	Right	Derecho	Правый	右
+Les deux	Both	Ambos	Оба	两侧
+Stop	Stop	Parar	Стоп	停止
+Vibrer à l’appui	Vibrate on press	Vibrar al pulsar	Вибрация при нажатии	按下时振动
+Effacer	Clear	Borrar	Очистить	清除
+Une impulsion par pression. Le maintien ne la répète pas.	One pulse per press. Holding does not repeat it.	Un pulso por pulsación. Mantener no lo repite.	Один импульс на нажатие без повтора при удержании.	每次按压振动一次，长按不会重复。
+Réglages USB	USB settings	Ajustes USB	Параметры USB	USB 设置
+Méthode commune aux moteurs et à la LED.	Shared by motors and LED.	Método común para motores y LED.	Общий режим для моторов и подсветки.	马达和灯条共用此方式。
+Choisir les boutons	Choose buttons	Elegir botones	Выбрать кнопки	选择按键
+ boutons sélectionnés	 selected	 seleccionados	 выбрано	 个已选
+Valider	Confirm	Confirmar	Подтвердить	确认
+Une impulsion par appui, après échange des boutons.	One pulse per press after remapping.	Un pulso por pulsación tras la reasignación.	Импульс после переназначения кнопок.	按重新分配后的按键触发振动。
+Tout désélectionner	Clear selection	Borrar selección	Снять выделение	全部取消
+Augmentez l’intensité du moteur pour le tester.	Raise motor intensity to test it.	Aumenta la intensidad del motor para probarlo.	Увеличьте мощность мотора для проверки.	请先调高马达强度再测试。
+Test LED envoyé. Vérifiez la lumière sur la manette.	LED test sent. Check the light bar.	Prueba enviada. Comprueba la luz.	Команда отправлена. Проверьте подсветку.	测试已发送，请查看灯条。
+Arrêt envoyé.	Stop sent.	Parada enviada.	Остановка отправлена.	已发送停止命令。
+Test envoyé. Vérifiez la vibration sur la manette.	Test sent. Check for vibration.	Prueba enviada. Comprueba la vibración.	Команда отправлена. Проверьте вибрацию.	测试已发送，请确认振动。
+Test impossible • 	Test failed • 	Prueba fallida • 	Ошибка теста • 	测试失败 •␠
+Si la manette ne répond pas, essayez Options + Home.	No response? Try Options + Home.	Si no responde, prueba Options + Home.	Нет реакции? Нажмите Options + Home.	无响应时请尝试 Options + Home。
+Choisissez une couleur à envoyer	Choose a color	Elige un color	Выберите цвет	选择颜色
+Cliquez sur une couleur pour la maintenir jusqu’au prochain choix.	Click a color to keep it until the next choice.	Pulsa un color para mantenerlo hasta el siguiente.	Цвет сохраняется до следующего выбора.	点击后保持该颜色，直到选择下一种。
+Aucun changement enregistré pendant le test.	The test does not save changes.	La prueba no guarda cambios.	Тест не сохраняет изменения.	测试期间不保存更改。
+Précédent	Previous	Anterior	Назад	上一个
+Suivant	Next	Siguiente	Далее	下一个
+Fermer	Close	Cerrar	Закрыть	关闭
+Choisir cette couleur	Use this color	Usar este color	Выбрать этот цвет	使用此颜色
+Combiné · USB	Combined · USB	Combinado · USB	Общий · USB	组合 · USB
+Combiné · contrôle USB	Combined · USB control	Combinado · control USB	Общий · управление USB	组合 · USB 控制
+LED + moteurs · USB	LED + motors · USB	LED + motores · USB	LED + моторы · USB	灯条和马达 · USB
+Séparé · USB	Separate · USB	Separado · USB	Раздельно · USB	分开 · USB
+Manette absente ou inaccessible.	Controller missing or inaccessible.	Mando no disponible.	Нет доступа к геймпаду.	手柄未连接或无法访问。
+Patientez avant le prochain test.	Wait before testing again.	Espera antes de repetir.	Подождите перед повтором.	请稍后再试。
+La commande USB a échoué.	USB command failed.	Error de comando USB.	Ошибка команды USB.	USB 命令失败。
+Service des effets indisponible.	Effects service unavailable.	Servicio de efectos no disponible.	Служба эффектов недоступна.	效果服务不可用。
+Le module n’a pas confirmé le profil. Vérifiez la connexion USB.	Profile not confirmed. Check USB.	Perfil sin confirmar. Comprueba el USB.	Профиль не подтверждён. Проверьте USB.	配置未确认，请检查 USB。
+Profil non confirmé par Linux.	Linux did not confirm the profile.	Linux no confirmó el perfil.	Linux не подтвердил профиль.	Linux 未确认配置。
+Effets non confirmés	Effects not confirmed	Efectos sin confirmar	Эффекты не подтверждены	效果未确认
+Aucun profil enregistré	No saved profiles	Sin perfiles guardados	Нет профилей	没有已保存的配置
+Guide rapide	Quick start	Guía rápida	Начало работы	快速入门
+Options + Home active le mode PC. Appuyez sur Croix pour vérifier la liaison.	Options + Home enables PC mode. Press Cross to check the connection.	Options + Home activa el modo PC. Pulsa Cruz para comprobarlo.	Options + Home включает режим ПК. Нажмите крестик для проверки.	按 Options + Home 启用电脑模式。按叉键检查连接。
+Cliquez sur le dessin pour échanger deux boutons. Le mode instantané donne 100 % dès le seuil franchi.	Click the drawing to swap buttons. Instant triggers reach 100% above the threshold.	Pulsa el dibujo para intercambiar botones. El gatillo instantáneo alcanza el 100 % al superar el umbral.	Нажмите на схему для обмена кнопок. Мгновенный режим даёт 100 % после порога.	点击手柄图交换按键。即时模式超过阈值后输出 100%。
+Ctrl+S enregistre. Ctrl+Entrée applique le profil dans Linux, même après fermeture.	Ctrl+S saves. Ctrl+Enter applies across Linux, even after closing.	Ctrl+S guarda. Ctrl+Intro aplica el perfil en Linux incluso después de cerrar.	Ctrl+S сохраняет. Ctrl+Enter применяет профиль в Linux даже после закрытия.	Ctrl+S 保存。Ctrl+Enter 在 Linux 全局应用，关闭后仍有效。

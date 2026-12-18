@@ -1,0 +1,9 @@
+[Unit]
+Description=Commandes LED et vibrations Zeroplus P4
+[Socket]
+ListenSequentialPacket=/run/zeroplus-effects.sock
+SocketUser=@UID@
+SocketMode=0600
+RemoveOnStop=yes
+[Install]
+WantedBy=sockets.target
