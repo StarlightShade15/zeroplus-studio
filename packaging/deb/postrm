@@ -1,0 +1,17 @@
+#!/bin/sh
+set -eu
+case "$1" in
+    remove|purge)
+        if [ -d /run/systemd/system ]; then
+            systemctl daemon-reload
+            udevadm control --reload-rules || true
+        fi ;;
+esac
+if [ "$1" = purge ]; then
+    deb-systemd-helper purge zeroplus-studio.socket zeroplus-effects.socket zeroplus-effects.service || true
+    for name in profil effets effets.tmp lock; do
+        path=/var/lib/zeroplus-studio/$name
+        if [ -f "$path" ]; then unlink "$path"; fi
+    done
+    rmdir /var/lib/zeroplus-studio 2>/dev/null || true
+fi

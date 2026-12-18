@@ -4,6 +4,16 @@
 
 Configura el mando **Steelplay / Lexip Metaltech Slim Pack JVAMUL00153** con receptor USB **0c12:0e19**. Comprueba los botones en directo y aplica perfiles en Linux. HID-BPF separa los gatillos de la palanca derecha sin modificar el firmware.
 
+## Instalar con doble clic
+
+[**Descargar Zeroplus Studio 1.0.0 para Linux de 64 bits (.deb)**](https://github.com/StarlightShade15/zeroplus-studio/releases/download/v1.0.0/zeroplus-studio_1.0.0_amd64.deb) · [SHA-256](https://github.com/StarlightShade15/zeroplus-studio/releases/download/v1.0.0/zeroplus-studio_1.0.0_amd64.deb.sha256)
+
+1. En Linux Mint 22 o Ubuntu 24.04 **amd64**, descarga el paquete y haz doble clic. Si se abre como archivo comprimido, usa **Abrir con → Instalador de paquetes**.
+2. Pulsa **Instalar** y autentícate. Mantén la conexión a Internet para las dependencias. El filtro HID-BPF ya está compilado. Puedes conectar el receptor después.
+3. Abre **Zeroplus Studio** desde el menú, pulsa **Options + Home** y prueba **Cruz**. Continúa en la sección 4.
+
+El núcleo necesita HID-BPF con struct_ops y BTF. El paquete permite el acceso a la cuenta local activa de `seat0`. Retira la instalación manual anterior con su desinstalador. Las secciones 2, 3 y 8 describen la versión desde el código fuente. Para desinstalar el paquete usa el gestor de software o `sudo apt remove zeroplus-studio`. Los perfiles personales se conservan.
+
 ![Zeroplus Studio · FPS](docs/es-0.png)
 
 ## 1. Compatibilidad y preparación
@@ -124,7 +134,7 @@ Cierra Studio y los juegos. Ejecuta la desinstalación desde el repositorio con 
 
 ## 9. Arquitectura y pruebas
 
-El filtro de `backend/studio.bpf.c` cambia el descriptor de 160 a 184 bytes. `backend/filter.h` transforma las entradas. Los servicios locales procesan 32 bytes de perfil y 13 bytes de efectos. Los sockets de `/run` se limitan a la cuenta de instalación. El perfil afecta a las aplicaciones de Linux que usan el mando. Prueba los idiomas y pestañas con entradas simuladas en una sesión gráfica.
+El filtro de `backend/studio.bpf.c` cambia el descriptor de 160 a 184 bytes. `backend/filter.h` transforma las entradas. Los servicios locales procesan 32 bytes de perfil y 13 bytes de efectos. En instalaciones manuales, los sockets de `/run` se limitan a la cuenta de instalación. El perfil afecta a las aplicaciones de Linux que usan el mando. Prueba los idiomas y pestañas con entradas simuladas en una sesión gráfica.
 
 ```bash
 for lang in en fr es ru zh; do ZEROPLUS_LANG=$lang /usr/bin/python3 -B test_ui.py; done

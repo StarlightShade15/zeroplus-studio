@@ -1,0 +1,8 @@
+Zeroplus Studio
+Source: https://github.com/StarlightShade15/zeroplus-studio
+Maintainer: StarlightShade15
+
+The HID-BPF filter in backend/studio.bpf.c is marked GPL-2.0-only.
+Its source and filter.h are shipped in /usr/share/doc/zeroplus-studio/bpf.
+See /usr/share/common-licenses/GPL-2 for the license text.
+The repository does not specify a separate license for the other components.

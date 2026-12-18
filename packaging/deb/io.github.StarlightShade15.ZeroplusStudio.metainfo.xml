@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.StarlightShade15.ZeroplusStudio</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>Zeroplus Studio</name>
+  <summary>Configure a Steelplay JVAMUL00153 gamepad</summary>
+  <summary xml:lang="fr">Configurez votre manette Steelplay JVAMUL00153</summary>
+  <description>
+    <p>Check controller input, swap buttons, tune sticks and triggers and save lighting and vibration settings for the 0c12:0e19 USB receiver.</p>
+    <p xml:lang="fr">Testez les commandes, échangez les boutons et réglez les sticks, les gâchettes, les LED et les vibrations du récepteur USB 0c12:0e19.</p>
+  </description>
+  <launchable type="desktop-id">zeroplus-studio.desktop</launchable>
+  <url type="homepage">https://github.com/StarlightShade15/zeroplus-studio</url>
+  <url type="bugtracker">https://github.com/StarlightShade15/zeroplus-studio/issues</url>
+  <developer id="io.github.starlightshade15"><name>StarlightShade15</name></developer>
+  <content_rating type="oars-1.1"/>
+  <provides><binary>zeroplus-studio</binary></provides>
+</component>

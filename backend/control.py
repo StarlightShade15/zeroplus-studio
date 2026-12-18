@@ -3,6 +3,7 @@ import ctypes as C
 import fcntl, os, socket, struct, sys, tempfile
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+from access import allowed
 from settings import FPS, validate, table
 
 STATE=Path('/var/lib/zeroplus-studio')
@@ -124,7 +125,7 @@ def main():
     with socket.socket(fileno=0) as s:
         s.settimeout(2)
         pid,uid,gid=struct.unpack('3i',s.getsockopt(socket.SOL_SOCKET,socket.SO_PEERCRED,12))
-        if uid!=int((Path(__file__).resolve().parent/'owner').read_text()): return
+        if not allowed(uid): return
         data=s.recv(1)
         if data==b'!':
             while len(data)<33:

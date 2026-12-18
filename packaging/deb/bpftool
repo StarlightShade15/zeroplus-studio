@@ -1,0 +1,13 @@
+#!/bin/sh
+# Ubuntu ships a version-selecting wrapper as well as kernel-specific tools.
+set -eu
+for tool in "/usr/lib/linux-tools/$(uname -r)/bpftool" /usr/sbin/bpftool /usr/bin/bpftool; do
+    if [ -x "$tool" ] && "$tool" version >/dev/null 2>&1; then
+        exec "$tool" "$@"
+    fi
+done
+# HWE tools may be newer than the running kernel after an update.
+tool=$(find -L /usr/lib/linux-tools -mindepth 2 -maxdepth 2 -type f -executable -name bpftool 2>/dev/null | sort -Vr | head -n 1)
+if [ -n "$tool" ]; then exec "$tool" "$@"; fi
+echo "Missing bpftool. Install linux-tools-$(uname -r)." >&2
+exit 1

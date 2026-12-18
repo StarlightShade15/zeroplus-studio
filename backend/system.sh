@@ -17,7 +17,7 @@ remove() {
     for name in "${names[@]}"; do unlink "$units/$name" 2>/dev/null || true; done
     udevadm control --reload-rules
     systemctl daemon-reload
-    for f in owner attach.py control.py output.py settings.py effects.py original.bin fixed.bin zeroplus.bpf.o; do
+    for f in owner attach.py access.py control.py output.py settings.py effects.py original.bin fixed.bin zeroplus.bpf.o; do
         unlink "$lib/$f" 2>/dev/null || true
     done
     rmdir "$lib" || true
@@ -33,7 +33,7 @@ if [[ ${1:-} == remove ]]; then
     exit 0
 fi
 [[ ${1:-} == install ]] || exit 1
-for path in "$lib" "$state" "$rule" /usr/local/lib/zeroplus-p4 "$units"/zeroplus-p4@.service.d "${names[@]/#/$units/}"; do
+for path in /usr/lib/zeroplus-studio "$lib" "$state" "$rule" /usr/local/lib/zeroplus-p4 "$units"/zeroplus-p4@.service.d "${names[@]/#/$units/}"; do
     if [[ -e $path || -L $path ]]; then echo "Already exists: $path" >&2; exit 1; fi
 done
 [[ $(stat --file-system --format=%T /sys/fs/bpf) == bpf_fs && -r /sys/kernel/btf/vmlinux ]]
@@ -50,7 +50,7 @@ install -d -m 755 "$lib"
 trap 'trap - ERR INT TERM; remove; exit 1' ERR INT TERM
 install -d -m 700 "$state"
 printf '%s\n' "$SUDO_UID" > "$lib/owner"
-install -m 644 control.py output.py ../settings.py ../effects.py original.bin fixed.bin "$lib/"
+install -m 644 access.py control.py output.py ../settings.py ../effects.py original.bin fixed.bin "$lib/"
 install -m 644 studio.o "$lib/zeroplus.bpf.o"
 sed "s|@BPFTOOL@|$tool|g" attach.py > "$lib/attach.py"
 for name in "${names[@]}"; do

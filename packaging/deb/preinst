@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+if [ "$1" = install ]; then
+    for entry in /usr/local/lib/zeroplus-studio /usr/local/lib/zeroplus-p4 \
+        /etc/systemd/system/zeroplus-p4@.service* /etc/systemd/system/zeroplus-studio.socket \
+        /etc/systemd/system/zeroplus-effects.socket /etc/systemd/system/zeroplus-effects.service \
+        /etc/systemd/system/zeroplus-studio@.service /etc/udev/rules.d/91-zeroplus-p4.rules; do
+        if [ -e "$entry" ] || [ -L "$entry" ]; then
+            echo "Existing manual installation detected ($entry). Use its uninstaller before installing this package." >&2
+            exit 1
+        fi
+    done
+fi

@@ -4,6 +4,16 @@
 
 Configure the **Steelplay / Lexip Metaltech Slim Pack JVAMUL00153** with USB receiver **0c12:0e19**. See live button presses and apply Linux-wide profiles. HID-BPF separates the triggers from the right stick without flashing the controller.
 
+## Install by double-clicking
+
+[**Download Zeroplus Studio 1.0.0 for 64-bit Linux (.deb)**](https://github.com/StarlightShade15/zeroplus-studio/releases/download/v1.0.0/zeroplus-studio_1.0.0_amd64.deb) · [SHA-256](https://github.com/StarlightShade15/zeroplus-studio/releases/download/v1.0.0/zeroplus-studio_1.0.0_amd64.deb.sha256)
+
+1. On Linux Mint 22 or Ubuntu 24.04 **amd64**, download and double-click the package. If it opens as an archive, choose **Open With → Package Installer**.
+2. Click **Install** and authenticate. Stay online for dependencies. The HID-BPF filter is prebuilt. The receiver can be connected later.
+3. Open **Zeroplus Studio** in the application menu, press **Options + Home** and test **Cross**. Skip to section 4.
+
+The kernel needs HID-BPF struct_ops and BTF. This package authorizes the active local account on `seat0`. Remove any manual installation with its own uninstaller first. Sections 2, 3 and 8 below cover source installs. To uninstall the package use the software manager or `sudo apt remove zeroplus-studio`. Personal profiles are kept.
+
 ![Zeroplus Studio · FPS](docs/en-0.png)
 
 ## 1. Compatibility and preparation
@@ -124,7 +134,7 @@ Close Studio and games. Run the removal command from the repository as the insta
 
 ## 9. Architecture and tests
 
-The filter in `backend/studio.bpf.c` changes the descriptor from 160 to 184 bytes. `backend/filter.h` transforms input. Local services process a 32-byte input profile and 13 bytes of effects settings. Sockets in `/run` are restricted to the installing account. The profile affects Linux applications using the device. Exercise all languages and tabs with simulated input from a graphical session.
+The filter in `backend/studio.bpf.c` changes the descriptor from 160 to 184 bytes. `backend/filter.h` transforms input. Local services process a 32-byte input profile and 13 bytes of effects settings. For manual installations, sockets in `/run` are restricted to the installing account. The profile affects Linux applications using the device. Exercise all languages and tabs with simulated input from a graphical session.
 
 ```bash
 for lang in en fr es ru zh; do ZEROPLUS_LANG=$lang /usr/bin/python3 -B test_ui.py; done

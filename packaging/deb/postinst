@@ -1,0 +1,25 @@
+#!/bin/sh
+set -eu
+case "$1" in
+    configure|abort-upgrade|abort-remove|abort-deconfigure) ;;
+    *) exit 0 ;;
+esac
+install -d -o root -g root -m 0700 /var/lib/zeroplus-studio
+for unit in zeroplus-studio.socket zeroplus-effects.socket zeroplus-effects.service; do
+    if deb-systemd-helper --quiet was-enabled "$unit"; then
+        deb-systemd-helper enable "$unit" >/dev/null
+    else
+        deb-systemd-helper update-state "$unit" >/dev/null
+    fi
+done
+if [ -d /run/systemd/system ]; then
+    systemctl daemon-reload
+    udevadm control --reload-rules || true
+    deb-systemd-invoke start zeroplus-studio.socket zeroplus-effects.socket || true
+    for device in /sys/bus/hid/devices/0003:0C12:0E19.*; do
+        [ -d "$device" ] || continue
+        systemctl start "zeroplus-p4@${device##*/}.service" ||
+            echo 'Controller unavailable. Check HID-BPF, bpftool and USB compatibility.' >&2
+    done
+    deb-systemd-invoke start zeroplus-effects.service || true
+fi

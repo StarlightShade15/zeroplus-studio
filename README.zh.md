@@ -4,6 +4,16 @@
 
 Zeroplus Studio 用于配置带有 **0c12:0e19** USB 接收器的 **Steelplay / Lexip Metaltech Slim Pack JVAMUL00153** 手柄。你可以实时测试按键，并在 Linux 中全局应用配置。HID-BPF 将扳机和右摇杆分开，无需修改固件。
 
+## 双击安装
+
+[**下载适用于 64 位 Linux 的 Zeroplus Studio 1.0.0 (.deb)**](https://github.com/StarlightShade15/zeroplus-studio/releases/download/v1.0.0/zeroplus-studio_1.0.0_amd64.deb) · [SHA-256](https://github.com/StarlightShade15/zeroplus-studio/releases/download/v1.0.0/zeroplus-studio_1.0.0_amd64.deb.sha256)
+
+1. 在 Linux Mint 22 或 Ubuntu 24.04 **amd64** 上下载软件包并双击。如果打开的是压缩包管理器，请选择**打开方式 → 软件包安装器**。
+2. 点击**安装**并完成系统认证。请保持联网以下载依赖项。HID-BPF 过滤器已预编译，安装后再插入接收器也可以。
+3. 从应用菜单打开 **Zeroplus Studio**，按 **Options + Home**，然后测试**叉键**。接下来请看第 4 节。
+
+内核必须支持 HID-BPF struct_ops 和 BTF。软件包允许 `seat0` 上当前活动的本地账户使用服务。如果以前手动安装过，请先使用原有卸载程序。下方第 2、3、8 节适用于源码安装。要卸载软件包，请使用软件管理器或运行 `sudo apt remove zeroplus-studio`。个人配置将保留。
+
 ![Zeroplus Studio · FPS](docs/zh-0.png)
 
 ## 1. 兼容性与准备
@@ -124,7 +134,7 @@ cp -i ~/.config/zeroplus-studio/profils.json ~/zeroplus-profiles-backup.json
 
 ## 9. 架构与测试
 
-`backend/studio.bpf.c` 将描述符从 160 字节修正为 184 字节。`backend/filter.h` 负责转换输入。本地服务处理 32 字节输入配置和 13 字节效果设置。`/run` 中的套接字仅允许安装账户访问。当前配置会影响使用该手柄的 Linux 应用。可在图形会话中使用下列命令模拟输入并测试所有语言和选项卡。
+`backend/studio.bpf.c` 将描述符从 160 字节修正为 184 字节。`backend/filter.h` 负责转换输入。本地服务处理 32 字节输入配置和 13 字节效果设置。手动安装时，`/run` 中的套接字仅允许安装账户访问。当前配置会影响使用该手柄的 Linux 应用。可在图形会话中使用下列命令模拟输入并测试所有语言和选项卡。
 
 ```bash
 for lang in en fr es ru zh; do ZEROPLUS_LANG=$lang /usr/bin/python3 -B test_ui.py; done

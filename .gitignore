@@ -9,3 +9,6 @@ __pycache__/
 .venv/
 profils.json
 *.zip
+
+/dist/
+*.deb

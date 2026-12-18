@@ -1,0 +1,13 @@
+Package: zeroplus-studio
+Version: 1.0.0
+Architecture: amd64
+Section: utils
+Priority: optional
+Maintainer: StarlightShade15 <210192155+StarlightShade15@users.noreply.github.com>
+Homepage: https://github.com/StarlightShade15/zeroplus-studio
+Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, python3-cairo, python3-libevdev, gir1.2-gtk-3.0, libbpf1, libsystemd0, systemd, udev, init-system-helpers, bpftool (>= 7.5) | linux-tools-generic-hwe-24.04 | linux-tools-generic (>= 6.12)
+Suggests: evtest, fonts-noto-cjk
+Description: Linux controller profiles for the Steelplay JVAMUL00153
+ Live input, button swaps, trigger curves, sticks, lighting and vibration.
+ Includes a prebuilt HID-BPF filter for the 0c12:0e19 USB receiver.
+ Requires a kernel with compatible HID-BPF struct_ops, BTF and systemd.

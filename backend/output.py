@@ -2,6 +2,7 @@
 import fcntl, sys, os, stat, socket, select, signal, struct, time, hashlib
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+from access import allowed
 from effects import DEFAULT,valid,rgb,packet
 CLOCK=time.monotonic
 ROOT=Path('/sys/bus/hid/devices')
@@ -178,7 +179,8 @@ def main():
                 if dev.ev in ready:dev.inputs()
                 if sock in ready:
                     with sock.accept()[0] as peer:
-                        if struct.unpack('3i',peer.getsockopt(socket.SOL_SOCKET,socket.SO_PEERCRED,12))[1]!=int((Path(__file__).resolve().parent/'owner').read_text()):continue
+                        uid=struct.unpack('3i',peer.getsockopt(socket.SOL_SOCKET,socket.SO_PEERCRED,12))[1]
+                        if not allowed(uid):continue
                         peer.settimeout(.03)
                         try:msg=peer.recv(64)
                         except OSError:continue

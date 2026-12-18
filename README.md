@@ -4,6 +4,16 @@
 
 Zeroplus Studio configure la **Steelplay / Lexip Metaltech Slim Pack JVAMUL00153** avec son récepteur USB **0c12:0e19**. Testez les boutons en direct et appliquez des profils à Linux. Le correctif sépare les gâchettes du stick droit via HID-BPF, sans reprogrammer la manette.
 
+## Installation par double-clic
+
+[**Télécharger Zeroplus Studio 1.0.0 pour Linux 64 bits (.deb)**](https://github.com/StarlightShade15/zeroplus-studio/releases/download/v1.0.0/zeroplus-studio_1.0.0_amd64.deb) · [SHA-256](https://github.com/StarlightShade15/zeroplus-studio/releases/download/v1.0.0/zeroplus-studio_1.0.0_amd64.deb.sha256)
+
+1. Sur Linux Mint 22 ou Ubuntu 24.04 **amd64**, téléchargez le fichier et double-cliquez dessus. Si une archive s’ouvre, utilisez **Ouvrir avec → Installateur de paquets**.
+2. Cliquez sur **Installer** et validez l’authentification Linux. Gardez Internet disponible pour les dépendances. Le filtre HID-BPF est déjà compilé. Vous pouvez brancher le récepteur après l’installation.
+3. Lancez **Zeroplus Studio** depuis le menu, appuyez sur **Options + Home** et testez **Croix**. Passez directement à la section 4.
+
+Le noyau doit prendre en charge HID-BPF avec struct_ops et BTF. Le paquet utilise le compte actif sur le poste local (`seat0`). Une ancienne installation manuelle doit être retirée avec son propre désinstalleur. Les étapes 2, 3 et 8 ci-dessous concernent la version source. Pour retirer le paquet, utilisez le gestionnaire de logiciels ou `sudo apt remove zeroplus-studio`. Les profils personnels sont conservés.
+
 ![Zeroplus Studio · FPS](docs/fr-0.png)
 
 ## 1. Compatibilité et préparation
@@ -124,7 +134,7 @@ Quittez Studio et les jeux, puis lancez la procédure de retrait depuis le dép�
 
 ## 9. Architecture et tests
 
-Le filtre de `backend/studio.bpf.c` corrige le descripteur de 160 à 184 octets. `backend/filter.h` transforme les entrées. Le service local applique 32 octets de profil et traite 13 octets de réglages d’effets. Les sockets sous `/run` sont limitées au compte d’installation. Le profil actif affecte les applications qui utilisent ce périphérique sous Linux. Pour tester les langues et fenêtres sans manipuler la manette, exécutez la boucle suivante depuis une session graphique.
+Le filtre de `backend/studio.bpf.c` corrige le descripteur de 160 à 184 octets. `backend/filter.h` transforme les entrées. Le service local applique 32 octets de profil et traite 13 octets de réglages d’effets. Pour l’installation manuelle, les sockets sous `/run` sont limitées au compte d’installation. Le profil actif affecte les applications qui utilisent ce périphérique sous Linux. Pour tester les langues et fenêtres sans manipuler la manette, exécutez la boucle suivante depuis une session graphique.
 
 ```bash
 for lang in en fr es ru zh; do ZEROPLUS_LANG=$lang /usr/bin/python3 -B test_ui.py; done

@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 -EsB /usr/lib/zeroplus-studio/studio.py "$@"
